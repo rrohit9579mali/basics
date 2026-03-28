@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#search-button {
+    background-color: aqua;
+    height: 4vh;
+    width: 15vh;
+    position: fixed;
+    right: 5%;
+    top: 3%;
+}
+
+#search-container {
+    height: 4vh;
+    width: 15vh;
+    position: fixed;
+    right: 13%;
+    top: 3%;
+    text-align: center;
+}
+nav{
+    background-color: rgb(15, 188, 197);
+}
